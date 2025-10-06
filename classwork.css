@@ -1,0 +1,59 @@
+.start {
+
+}
+body {
+    background-color: rgb(63, 63, 63);
+    font-family: 'outfit';
+    color: white;
+    padding: 15px;
+}
+
+.title {
+    font-size: 15px;
+}
+
+.hero {
+    position: relative;
+    text-align: center;
+}
+
+.welcome-title {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-weight: 800;
+    font-size: 30px;
+}
+
+.welcome-img {
+    border-radius: 10px;
+    opacity: 60%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 768px){
+    body {
+        
+    }
+}

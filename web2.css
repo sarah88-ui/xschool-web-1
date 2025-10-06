@@ -1,0 +1,897 @@
+*{
+    margin: 0;
+    padding: 0%;
+}
+.first-img {
+    width: 15%;
+    margin-top: 12px;
+    margin-right: 1%;
+}
+
+.icon {
+    position: absolute;
+    width: 3%;
+    margin-top: 6.5%;
+    margin-left: 4%;
+    z-index: 1;
+
+}
+
+.search-box {
+    display: flex;
+    position: relative;
+    width: 48%;
+}
+
+.search-box input {
+    margin-top: 5%;
+    margin-left: 2%;
+    padding-left: 6%;
+    font-size: 15px;
+    color: gray;
+    width: 100%;
+    height: 40%;
+    border-radius: 40px;
+}
+
+.login {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    text-decoration: none;
+    font-size: 20px;
+    height: 8%;
+    width: 80px;
+    margin-top: 2.5%;
+    margin-left: 2%;
+    border-radius: 25px;
+    padding: 7px;
+    color: black;
+}
+
+.login:hover{
+    color: rgb(47, 176, 241);
+    transition: 0.5s ease;
+}
+
+.first-button {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    text-decoration: none;
+    font-size: 17px;
+    background: rgb(47, 176, 241);
+    color: white;
+    border: none;
+    height: 8%;
+    width: 80px;
+    margin-top: 2.5%;
+    margin-left: 2%;
+    border-radius: 25px;
+    padding: 7px;
+}
+
+.navbar {
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: space-around;
+    text-decoration: none;
+    padding: 14px;
+    background-color: rgb(255, 255, 255);
+    margin-left: 10%;
+    margin-right: 10%;
+}
+.neck {
+    display: flex;
+    justify-content: center;
+    background-color: pink;
+    padding: 15px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.body {
+    font-size: 20px;
+    background-image: url(edu\ tool\ 2.webp);
+    background-size: cover;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-bottom: 220px;
+    
+}
+.h1 {
+    text-align: center;
+    padding-top: 2%;
+    font-size: 50px;
+    font-weight: 100;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.writing {
+    padding-top: 3%;
+    margin-left: 12%;
+   
+}
+.button {
+    align-items: center;
+    font-size: 20px;
+    margin-top: 2%;
+    margin-left: 12%;
+    background-color: rgb(1, 144, 216);
+    height: 7vh;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding-right: 7%;
+    padding-left: 7%;
+    border-radius: 25px;
+    margin-bottom: 4%;
+
+}
+.first{
+    display: flex;
+    margin-left: 4%;
+    margin-right: 40px;
+    margin-top: 10px;
+    justify-content: center;
+}
+
+#h1 {
+    
+    padding-top: 2%;
+    font-size: 50px;
+    font-weight: 100;
+    font-family: Arial, Helvetica, sans-serif;  
+    
+}
+.next-body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 1%;
+    margin-right: 10%;
+    
+}
+.next { 
+    display: flex;
+    margin-top: 3%;
+}
+
+.edu-tool {
+    width: 22%;
+}
+
+.next-body{
+    width: 95%;
+    padding-bottom: 20px;
+    text-align: center;
+    margin-right: 21%;
+}
+
+.dive {
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    background: rgb(47, 176, 241);
+    color: white;
+    border: none;
+    height: 7vh;
+    width: 40%;
+    margin-top: 35px;
+    border-radius: 25px;
+    padding: 10px;
+}
+
+.boxs {
+    display: flex;
+    flex-wrap: wrap;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 20px;
+    padding-top: 70px;
+    padding-left: 10%;
+    padding-right: 10%;
+    margin-bottom: 50px;
+}
+
+.box {
+    border: 1px solid rgb(137, 137, 137);
+    margin: 0 auto;
+    border-radius: 15px;
+    text-align: center;
+    width: 48%;
+    height: auto;
+}  
+
+.box-top {
+    color: rgb(106, 180, 245);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    text-align: center;
+    margin-top: 4%;
+}
+
+.box-body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 20;
+    font-size: 20px;
+    color: rgb(79, 78, 78);
+    text-align: center;
+    margin: 30px;
+}
+
+.box-body-1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 20;
+    font-size: 20px;
+    color: rgb(79, 78, 78);
+    text-align: center;
+    margin: 30px;
+    padding-bottom: 3%;
+}
+
+.button-1 {
+    font-size: 15px;
+    background-color: rgb(1, 144, 216);
+    height: 5vh;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding-right: 7%;
+    padding-left: 7%;
+    border-radius: 25px;
+    margin-bottom: 4%;
+}
+.pink {
+    background-color: rgb(255, 214, 221);
+
+}
+.follow {
+font-family: Arial, Helvetica, sans-serif;
+font-size: 20px;
+padding-top: 2%;
+padding-left: 7%;
+padding-right: 7%;
+text-align: center;
+}
+
+.pink-body {
+    display: flex;
+    justify-content: space-around;
+}
+.pink-1 {
+    margin-top: 5%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.pink1-top {
+    font-size: 30px;
+    font-weight: 130;
+    margin-bottom: 2%;
+    margin-left: 40%;
+    margin-top: 10%;
+
+}
+
+.pink1-body {
+    font-weight: 60;
+    font-size: 20px;
+    margin-left: 40%;
+    margin-right: 10%;
+}
+
+.pink-image {
+    margin-top: 5%;
+    width: 35%;
+}
+.pink-2 {
+    margin-top: 20%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.pink2-top {
+    font-size: 30px;
+    font-weight: 130;
+   margin-bottom: 2%;
+}
+.pink2-body {
+    font-weight: 60;
+    font-size: 20px;
+    margin-right: 35%;
+    margin-left: 15%;
+}
+.pink-button {
+    margin: 33%;
+    align-items: center;
+    font-size: 15px;
+    background-color: rgb(1, 144, 216);
+    height: 7vh;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding-right: 7%;
+    padding-left: 7%;
+    border-radius: 25px;
+    margin-top: 3%;
+    margin-bottom: 4%;
+    font-size: 20px;
+}
+.blue {
+    background-color: rgb(3, 147, 195);
+}
+.blue-h1 {
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    font-weight: 100;
+    padding-top: 4%;
+}
+.blue-bar {
+    display: flex;
+    justify-content: space-around;
+    
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-top: 2%;
+}
+
+.blue-bar-inside {
+    text-align: center;
+}
+
+.blue-img6-1 {
+width: 45%;
+}
+
+.blue-img6-2 {
+width: 53%;
+
+}
+    
+.blue-img6-3 {
+width: 54%;
+margin-top: 5.5%;
+}
+
+.blue-word {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+    color: white;
+    margin-right: 10%;
+    margin-left: 15%;
+}
+
+.yellow-text{
+    color: yellow;
+    font-size: 25px;
+}
+
+.blue-img-6-4 {
+    width: 70%;
+    margin-top: 4%;
+    margin-left: 15%;
+    margin-bottom: 4%;
+}
+.white-bar-inside {
+    display: flex;
+}
+
+.white-writing {
+    margin-top: 5%;
+}
+.white-img {
+    width: 13.5%;
+}
+.white-button {
+    font-size: 15px;
+    background-color: rgb(1, 144, 216);
+    height: 7vh;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding-right: 10%;
+    padding-left: 10%;
+    border-radius: 25px;
+    margin-top: 5%;
+    margin-bottom: 4%;
+    margin-left: 35%;
+    font-size: 20px;
+}
+
+.last {
+    background-image: url(edu\ tool\ 8.webp);
+    background-size: cover;
+    padding-bottom: 180px;
+}
+
+.last-writing {
+    color: white;
+    padding-top: 8%;
+    padding-left: 20%;
+    font-size: 55px;
+    font-weight: 550;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.last-button {
+    font-size: 20px;
+    background-color: rgb(1, 129, 194);
+    height: 7vh;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding-right: 7%;
+    padding-left: 7%;
+    border-radius: 25px;
+    margin-top: 3%;
+    margin-left: 24%;
+}
+
+.gray {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 5%;
+    padding-bottom: 6%;
+    padding-left: 10%;
+    padding-right: 10%;
+    background-color: grey;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    font-weight: 50;
+    color: white;
+}
+
+.gray-1 p{
+font-size: 15px;
+line-height: 40px;
+}
+
+@media (max-width:1100px) {
+
+    .icon {
+    position: absolute;
+    width: 3%;
+    margin-top: 6.3%;
+    margin-left: 4%;
+    z-index: 1;
+}
+
+    .search-box {
+    display: flex;
+    position: relative;
+    width: 60%;
+    }
+
+    .search-box input {
+    margin-top: 5%;
+    margin-left: 2%;
+    padding-left: 6%;
+    font-size: 13px;
+    color: gray;
+    width: 100%;
+    height: 40%;
+    border-radius: 40px;
+    }
+
+    .login {
+    font-size: 17px;
+    }
+
+    .first-button {
+        font-size: 15px;
+    }
+    .dive {
+        height: 5vh;
+        font-size: 15px; 
+    }
+}
+
+@media (max-width:990px) {
+    .icon {
+    position: absolute;
+    width: 2.5%;
+    margin-top: 6.3%;
+    margin-left: 4%;
+    z-index: 1;
+    }
+
+    .search-box {
+    display: flex;
+    position: relative;
+    width: 60%;
+    }
+
+    .search-box input {
+    margin-top: 5%;
+    margin-left: 2%;
+    padding-left: 6%;
+    font-size: 12px;
+    color: gray;
+    width: 100%;
+    height: 40%;
+    border-radius: 40px;
+    }
+   
+    .login {
+        font-size: 16px;
+    }
+    .first-button {
+        font-size: 14px;
+    }
+    .navbar {
+        font-size: 13px;
+    }
+    .neck {
+        font-size: 13px;
+    }
+    .h1 {
+        font-size: 35px;
+    }
+    .writing {
+        font-size: 15px;
+    }
+    .follow {
+        font-size: 15px;
+    }
+    .button {
+        height: 5vh;
+        font-size: 15px;
+    }
+    .body {
+        padding-bottom: 60px;
+    }
+    #h1 {
+        font-size: 35px;
+    }
+    .dive {
+        height: 5vh;
+        font-size: 15px;
+    }
+    .box-top {
+        font-size: 28px;
+    }
+    .box-body {
+        font-size: 15px;
+    }
+    .box-body-1 {
+        font-size: 15px;
+    }
+    .box button {
+        font-size: 15px;
+        height: 5vh;
+    }
+    .pink1-top {
+        font-size: 20px;
+    }
+    .pink1-body {
+        font-size: 13px;
+    }
+    .pink2-top {
+        font-size: 20px;
+    }
+    .pink2-body {
+        font-size: 15px;
+    }
+    .pink-button {
+        height: 5vh;
+        font-size: 15px;
+    }
+    .blue-h1 {
+        font-size: 35px;
+    }
+    .blue-word {
+        font-size: 15px;
+    }
+    .yellow-text {
+        font-size: 22px;
+    }
+    .white-button {
+    height: 5vh;
+    font-size: 15px;
+    }
+    .last {
+        padding-bottom: 90px;
+    }
+    .last-writing {
+        font-size: 35px;
+    }
+    .last-button {
+    height: 5vh;
+    font-size: 15px;
+    }
+    .gray-1 h6 {
+        font-size: 22px;
+    }
+    .gray-1 p {
+        font-size: 10px;
+    }
+    }
+    @media (max-width:850px) {
+
+    .icon {
+    position: absolute;
+    width: 2.5%;
+    margin-top: 6.5%;
+    margin-left: 4%;
+    z-index: 1;
+    }
+
+    .search-box {
+    display: flex;
+    position: relative;
+    width: 60%;
+    }
+
+    .search-box input {
+    margin-top: 5%;
+    margin-left: 2%;
+    padding-left: 6%;
+    font-size: 10px;
+    color: gray;
+    width: 100%;
+    height: 40%;
+    border-radius: 40px;
+    }
+   
+    .login {
+        font-size: 14px;
+    }
+    .first-button {
+        font-size: 12px;
+    }
+    
+    .navbar {
+        font-size: 10px;
+    }
+    .neck {
+        font-size: 10px;
+    }
+    .h1 {
+        font-size: 30px;
+    }
+    .writing {
+        font-size: 12px;
+    }
+    .follow {
+        font-size: 12px;
+    }
+    .button {
+        height: 4vh;
+        font-size: 12px;
+    }
+    .body {
+        padding-bottom: 50px;
+    }
+    #h1 {
+        font-size: 30px;
+    }
+    .dive {
+        height: 4vh;
+        font-size: 12px;
+    }
+    .box-top {
+        font-size: 22px;
+    }
+    .box-body {
+        font-size: 12px;
+    }
+    .box-body-1 {
+        font-size: 12px;
+    }
+    .box button {
+        font-size: 12px;
+        height: 4vh;
+    }
+    .pink1-top {
+        font-size: 16px;
+    }
+    .pink1-body {
+        font-size: 10px;
+    }
+    .pink2-top {
+        font-size: 16px;
+    }
+    .pink2-body {
+        font-size: 12px;
+    }
+    .blue-h1 {
+        font-size: 30px;
+    }
+    .blue-word {
+        font-size: 12px;
+    }
+    .yellow-text {
+        font-size: 19px;
+    }
+    .white-button {
+    height: 4vh;
+    font-size: 12px;
+    }
+    .last {
+        padding-bottom: 60px;
+    }
+    .last-writing {
+        font-size: 30px;
+    }
+    .last-button {
+    height: 4vh;
+    font-size: 12px;
+    }
+    .gray-1 h6 {
+        font-size: 15px;
+    }
+    .gray-1 p {
+        font-size: 7px;
+    }
+}
+@media (max-width:720px) {
+
+    .icon {
+    position: absolute;
+    width: 4%;
+    margin-top: 7%;
+    margin-left: 6%;
+    z-index: 1;
+    }
+
+    .search-box {
+    display: flex;
+    position: relative;
+    width: 60%;
+    height: 8vh;
+    }
+
+    .search-box input {
+    margin-top: 5%;
+    margin-left: 2%;
+    padding-left: 10%;
+    font-size: 9px;
+    color: gray;
+    width: 100%;
+    height: 40%;
+    border-radius: 40px;
+    }
+   
+    .login {
+        font-size: 12px;
+    }
+    .first-button {
+        font-size: 11px;
+    }
+    .dive {
+    font-size: 11px;
+    width: 40%;
+}
+}
+@media (max-width:600px) {
+    *{
+        margin: 0;
+        padding: 0;
+    }
+    .first-img {
+        height: 80%;
+        width: 20%;
+        margin-top: 12px;
+    }
+
+    .icon {
+        width: 10px;
+        height: 10px;
+        position: absolute;
+        transform: translateY(-50%);  
+        top: 17%; 
+    }
+    .search-box {
+        display: flex;
+        position: relative;
+        width: 100%;
+        height: 6vh;
+        margin-top: 1%;
+    }
+    .search-box input {
+    margin-top: 5%;
+    margin-left: 2%;
+    padding-left: 12%;
+    width: 150%;
+    height: 50%;
+    border-radius: 20px;
+    font-size: 8.5px;
+    }
+    
+    .first-button {
+        text-align: center;
+        width: 100px;
+        height: 8px;
+        font-size: 10px;
+        border-radius: 12px;
+        margin-top: 3%;
+    }
+
+    .login{
+        text-align: center;
+        font-size: 12px;
+        border-radius: 5px;
+    }
+
+    .navbar {
+        font-size: 6px;
+    } 
+    .neck {
+        font-size: 8px;
+    }
+    .h1 {
+        font-size: 20px;
+    }
+    .writing {
+        font-size: 8px;
+    }
+    .follow {
+        font-size: 8px;
+        padding-top: 5px;
+    }
+    .button {
+        height: 2vh;
+        font-size: 8px;
+    }
+    .body {
+        padding-bottom: 10px;
+    }
+    #h1 {
+        font-size: 20px;
+    }
+    .dive {
+        height: 2vh;
+        font-size: 8px;
+        width: 40%;
+        padding: 0;
+    }
+    .boxs {
+        padding-top: 15px;
+        width: 100%;
+        padding-left: 0;
+    }
+    .box-top {
+        font-size: 15px;
+    }
+    .box-body {
+        font-size: 8px;
+    }
+    .box-body-1 {
+        font-size: 8px;
+    }
+    .box button {
+        font-size: 8px;
+        height: 2vh;
+    }
+    .pink1-top {
+        font-size: 12px;
+    }
+    .pink1-body {
+        font-size: 8px;
+    }
+    .pink2-top {
+        font-size: 12px;
+    }
+    .pink2-body {
+        font-size: 8px;
+    }
+    .blue-h1 {
+        font-size: 20px;
+    }
+    .blue-word {
+        font-size: 8px;
+    }
+    .yellow-text {
+        font-size: 15px;
+    }
+    .white-button {
+    height: 2vh;
+    font-size: 8px;
+    }
+    .last {
+        padding-bottom: 25px;
+    }
+    .last-writing {
+        font-size: 20px;
+    }
+    .last-button {
+    height: 2vh;
+    font-size: 8px;
+    }
+    .gray-1 h6 {
+        font-size: 10px;
+    }
+    .gray-1 p {
+        font-size: 7px;
+    }
+}
